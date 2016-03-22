@@ -1,1 +1,1 @@
-2016 Nemmy Inc.
+© 2016 Nemmy Inc.
